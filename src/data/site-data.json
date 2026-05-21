@@ -32,7 +32,14 @@
       "sub": "La técnica al servicio de la emoción. El arte al servicio de tu historia."
     }
   ],
-  "galleryCategories": ["Todos", "Retratos", "Editorial", "Bodas", "Paisaje", "Urbano"],
+  "galleryCategories": [
+    "Todos",
+    "Retratos",
+    "Editorial",
+    "Bodas",
+    "Paisaje",
+    "Urbano"
+  ],
   "galleryImages": [
     {
       "src": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80",
@@ -121,17 +128,26 @@
   ],
   "aboutData": {
     "label": "Sobre mí",
-    "name": "Alejandro Díaz",
-    "title": "Fotógrafo Editorial & Creativo",
+    "name": "Alejandro Dominguez",
+    "title": "Fotógrafo",
     "bio": [
       "Más de una década capturando la esencia de cada momento. Mi trabajo nace de la convicción de que la fotografía es el lenguaje más universal: trasciende fronteras, idiomas y culturas.",
       "Especializado en fotografía editorial, retratos y eventos sociales, combino técnica depurada con una sensibilidad artística que busca revelar lo extraordinario en lo cotidiano."
     ],
     "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=900&q=80",
     "stats": [
-      { "value": "10+", "label": "Años de experiencia" },
-      { "value": "500+", "label": "Proyectos completados" },
-      { "value": "50+", "label": "Premios y reconocimientos" }
+      {
+        "value": "10+",
+        "label": "Años de experiencia"
+      },
+      {
+        "value": "500+",
+        "label": "Proyectos completados"
+      },
+      {
+        "value": "50+",
+        "label": "Clientes en Fomosa y Chaco"
+      }
     ]
   },
   "servicesData": [
