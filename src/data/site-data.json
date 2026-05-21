@@ -1,32 +1,32 @@
 {
   "siteConfig": {
     "name": "AD Fotografías",
-    "tagline": "Fotografía Editorial & Creativa",
-    "email": "contacto@adfotografias.com",
-    "phone": "+54 9 11 0000-0000",
-    "location": "Buenos Aires, Argentina",
-    "instagram": "https://instagram.com/adfotografias",
-    "facebook": "https://facebook.com/adfotografias",
-    "whatsapp": "https://wa.me/5491100000000"
+    "tagline": "Fotografía para Eventos Sociales",
+    "email": "aleshitodesign@gmail.com",
+    "phone": "+54 9 3704 20-0048",
+    "location": "Formosa, Argentina",
+    "instagram": "https://www.instagram.com/ad.fotografias.ok/",
+    "facebook": "https://www.facebook.com/aleshitodesignphoto",
+    "whatsapp": "https://wa.me/5493704200048"
   },
   "heroSlides": [
     {
       "id": 1,
-      "image": "https://images.unsplash.com/photo-1554080353-a576cf803bda?w=1920&q=80",
+      "image": "/uploads/1779366028034-597884457.jpeg",
       "headline": "Capturando",
       "headlineItalic": "lo efímero",
       "sub": "Fotografía editorial y artística que transforma instantes en arte eterno."
     },
     {
       "id": 2,
-      "image": "https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=1920&q=80",
+      "image": "/uploads/1779366052294-39281495.jpeg",
       "headline": "Luz que",
       "headlineItalic": "revela",
       "sub": "Cada imagen cuenta una historia que las palabras no pueden expresar."
     },
     {
       "id": 3,
-      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=80",
+      "image": "/uploads/1779366064251-439807281.jpeg",
       "headline": "Momentos",
       "headlineItalic": "eternos",
       "sub": "La técnica al servicio de la emoción. El arte al servicio de tu historia."
@@ -34,11 +34,11 @@
   ],
   "galleryCategories": [
     "Todos",
-    "Retratos",
-    "Editorial",
     "Bodas",
-    "Paisaje",
-    "Urbano"
+    "Infantiles",
+    "15 Años",
+    "Recepciones",
+    "Sesiones"
   ],
   "galleryImages": [
     {
@@ -229,7 +229,7 @@
     }
   ],
   "ctaData": {
-    "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=1920&q=80",
+    "image": "/uploads/1779365941168-437412877.jpeg",
     "title": "Hagamos algo",
     "titleItalic": "extraordinario",
     "subtitle": "¿Tienes un proyecto en mente? Hablemos sobre cómo transformar tu visión en imágenes que impacten."
