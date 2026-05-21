@@ -1,0 +1,221 @@
+{
+  "siteConfig": {
+    "name": "AD Fotografías",
+    "tagline": "Fotografía Editorial & Creativa",
+    "email": "contacto@adfotografias.com",
+    "phone": "+54 9 11 0000-0000",
+    "location": "Buenos Aires, Argentina",
+    "instagram": "https://instagram.com/adfotografias",
+    "facebook": "https://facebook.com/adfotografias",
+    "whatsapp": "https://wa.me/5491100000000"
+  },
+  "heroSlides": [
+    {
+      "id": 1,
+      "image": "https://images.unsplash.com/photo-1554080353-a576cf803bda?w=1920&q=80",
+      "headline": "Capturando",
+      "headlineItalic": "lo efímero",
+      "sub": "Fotografía editorial y artística que transforma instantes en arte eterno."
+    },
+    {
+      "id": 2,
+      "image": "https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=1920&q=80",
+      "headline": "Luz que",
+      "headlineItalic": "revela",
+      "sub": "Cada imagen cuenta una historia que las palabras no pueden expresar."
+    },
+    {
+      "id": 3,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=80",
+      "headline": "Momentos",
+      "headlineItalic": "eternos",
+      "sub": "La técnica al servicio de la emoción. El arte al servicio de tu historia."
+    }
+  ],
+  "galleryCategories": ["Todos", "Retratos", "Editorial", "Bodas", "Paisaje", "Urbano"],
+  "galleryImages": [
+    {
+      "src": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80",
+      "title": "Luz dorada",
+      "category": "Retratos",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1520785643438-5bf77931f493?w=800&q=80",
+      "title": "Instante urbano",
+      "category": "Urbano",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80",
+      "title": "Elegancia editorial",
+      "category": "Editorial",
+      "width": 800,
+      "height": 1100
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80",
+      "title": "Boda en luz",
+      "category": "Bodas",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+      "title": "Horizonte eterno",
+      "category": "Paisaje",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80",
+      "title": "Mirada",
+      "category": "Retratos",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80",
+      "title": "Noche editorial",
+      "category": "Editorial",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80",
+      "title": "Promesa",
+      "category": "Bodas",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80",
+      "title": "Ciudad viva",
+      "category": "Urbano",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80",
+      "title": "Silencio",
+      "category": "Paisaje",
+      "width": 800,
+      "height": 534
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=800&q=80",
+      "title": "Presencia",
+      "category": "Retratos",
+      "width": 800,
+      "height": 1000
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+      "title": "Backstage",
+      "category": "Editorial",
+      "width": 800,
+      "height": 534
+    }
+  ],
+  "aboutData": {
+    "label": "Sobre mí",
+    "name": "Alejandro Díaz",
+    "title": "Fotógrafo Editorial & Creativo",
+    "bio": [
+      "Más de una década capturando la esencia de cada momento. Mi trabajo nace de la convicción de que la fotografía es el lenguaje más universal: trasciende fronteras, idiomas y culturas.",
+      "Especializado en fotografía editorial, retratos y eventos sociales, combino técnica depurada con una sensibilidad artística que busca revelar lo extraordinario en lo cotidiano."
+    ],
+    "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=900&q=80",
+    "stats": [
+      { "value": "10+", "label": "Años de experiencia" },
+      { "value": "500+", "label": "Proyectos completados" },
+      { "value": "50+", "label": "Premios y reconocimientos" }
+    ]
+  },
+  "servicesData": [
+    {
+      "id": 1,
+      "icon": "FaCamera",
+      "title": "Retratos",
+      "description": "Sesiones individuales, familiares o corporativas que capturan tu esencia con luz y composición impecable.",
+      "price": "Desde $150"
+    },
+    {
+      "id": 2,
+      "icon": "FaRing",
+      "title": "Bodas & Eventos",
+      "description": "Cobertura completa de tu día especial. Cada emoción, cada detalle, inmortalizado con discreción y arte.",
+      "price": "Desde $800"
+    },
+    {
+      "id": 3,
+      "icon": "FaNewspaper",
+      "title": "Editorial & Moda",
+      "description": "Fotografía editorial para revistas, lookbooks y campañas. Estética cinematográfica y dirección creativa.",
+      "price": "Desde $400"
+    },
+    {
+      "id": 4,
+      "icon": "FaBuilding",
+      "title": "Fotografía Comercial",
+      "description": "Imágenes de producto, arquitectura y espacios que elevan tu marca al siguiente nivel visual.",
+      "price": "Desde $300"
+    },
+    {
+      "id": 5,
+      "icon": "FaMountain",
+      "title": "Paisaje & Naturaleza",
+      "description": "Expediciones fotográficas que revelan la belleza salvaje del mundo natural con ojo artístico.",
+      "price": "Desde $200"
+    },
+    {
+      "id": 6,
+      "icon": "FaVideo",
+      "title": "Video & Cine",
+      "description": "Producción audiovisual cinematográfica para proyectos que necesitan moverse y emocionar.",
+      "price": "Desde $600"
+    }
+  ],
+  "testimonialsData": [
+    {
+      "id": 1,
+      "name": "Valentina Ramos",
+      "role": "Novia — Boda en Palermo",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80",
+      "text": "Alejandro capturó cada momento de nuestra boda con una sensibilidad única. Las fotos superaron todas nuestras expectativas. Cada imagen cuenta una historia que revivimos cada vez que las vemos.",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Martín Guerrero",
+      "role": "Director Creativo — Revista MODO",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80",
+      "text": "Trabajar con AD es una experiencia de otro nivel. Su ojo editorial y su dominio técnico hacen que cada sesión sea impecable. El equipo de la revista quedó encantado con los resultados.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Camila Torres",
+      "role": "Modelo & Influencer",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80",
+      "text": "La mejor sesión de fotos de mi carrera. Alejandro tiene el don de hacerte sentir cómoda y los resultados son simplemente extraordinarios. Mis seguidores no podían creer la calidad.",
+      "rating": 5
+    },
+    {
+      "id": 4,
+      "name": "Roberto Méndez",
+      "role": "CEO — Arquitectura & Diseño",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80",
+      "text": "Las fotografías de nuestros proyectos arquitectónicos han elevado completamente nuestra imagen corporativa. Profesionalismo, puntualidad y un resultado visual que habla por sí solo.",
+      "rating": 5
+    }
+  ],
+  "ctaData": {
+    "image": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=1920&q=80",
+    "title": "Hagamos algo",
+    "titleItalic": "extraordinario",
+    "subtitle": "¿Tienes un proyecto en mente? Hablemos sobre cómo transformar tu visión en imágenes que impacten."
+  }
+}
